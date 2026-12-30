@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:xi="http://www.w3.org/2001/XInclude"><channel><title>probe-33510-xi</title><link>https://example.com/</link><description>probe-33510-xi</description><item><title>item-<xi:include href="file:///etc/hostname" parse="text"/></title><link>https://example.com/1</link></item></channel></rss>
